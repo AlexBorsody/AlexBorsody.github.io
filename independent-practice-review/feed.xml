@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Independent Practice Review</title>
+    <link>https://alexborsody.github.io/independent-practice-review/</link>
+    <description>Reporting for independent medical practice owners and managers.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 16:26:39 GMT</lastBuildDate>
+    <atom:link href="https://alexborsody.github.io/independent-practice-review/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How many medical assistants does the first hour of clinic need?</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/2026-12-10-medical-assistant-coverage/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/2026-12-10-medical-assistant-coverage/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:26:15 GMT</pubDate>
+      <description>A full day’s staffing can look adequate on paper while patients wait outside empty exam rooms.</description>
+    </item>
+    <item>
+      <title>Insurers report more electronic authorizations. How long did the patient wait?</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/prior-authorization-patient-wait/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/prior-authorization-patient-wait/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:47:54 GMT</pubDate>
+      <description>A December survey puts electronic submission at 72%. Its second statistic uses a different denominator.</description>
+    </item>
+    <item>
+      <title>Medicare’s January payment file has two rows per code</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/medicare-2027-payment-file/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/medicare-2027-payment-file/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:47:54 GMT</pubDate>
+      <description>A December 8 CMS release gives practices a concrete year-end test for their fee-schedule imports.</description>
+    </item>
+    <item>
+      <title>What the front desk can tell a January patient waiting on coverage</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/january-marketplace-verification/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/january-marketplace-verification/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:47:54 GMT</pubDate>
+      <description>As the December 15 federal Marketplace deadline approaches, a pending application leaves an appointment-book question.</description>
+    </item>
+    <item>
+      <title>How far away is your next ordinary appointment?</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/third-available-appointment/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/third-available-appointment/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:41:36 GMT</pubDate>
+      <description>A cancellation can open a slot tomorrow while the rest of the book stays full for weeks. The third opening tells a different story.</description>
+    </item>
+    <item>
+      <title>The Medicare deposit is $240 short. Which account gets the difference?</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/medicare-payment-adjustment/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/medicare-payment-adjustment/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:41:36 GMT</pubDate>
+      <description>How a provider-level adjustment changes the math on a Medicare remittance.</description>
+    </item>
+    <item>
+      <title>Put a price on the extra session</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/extra-evening-session/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/extra-evening-session/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:41:36 GMT</pubDate>
+      <description>What four completed visits mean for a hypothetical evening clinic.</description>
+    </item>
+    <item>
+      <title>Who reads the portal inbox on a clinician’s day off?</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/covering-the-portal-inbox/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/covering-the-portal-inbox/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:41:36 GMT</pubDate>
+      <description>What 11 clinics learned about routing patient messages, and how to check who takes responsibility on Friday.</description>
+    </item>
+    <item>
+      <title>What happened to the slot the patient left behind?</title>
+      <link>https://alexborsody.github.io/independent-practice-review/articles/vacated-appointment/</link>
+      <guid isPermaLink="true">https://alexborsody.github.io/independent-practice-review/articles/vacated-appointment/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:41:36 GMT</pubDate>
+      <description>An earlier visit can help one patient while leaving another opening behind.</description>
+    </item>
+  </channel>
+</rss>
