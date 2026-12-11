@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Operational Security Review</title>
+    <title>AI Cybersecurity Review</title>
     <link>https://alexborsody.github.io/operational-security-review/</link>
-    <description>Independent reporting on security operations, incident response and recovery.</description>
+    <description>Independent reporting on permissions, incident response and recovery for teams operating AI systems, agents and integrations.</description>
     <language>en-us</language>
     <atom:link href="https://alexborsody.github.io/operational-security-review/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>After an AI connector is disconnected, who can still read the files?</title>
+      <link>https://alexborsody.github.io/operational-security-review/articles/2026-12-10-ai-connector-revocation/</link>
+      <guid isPermaLink="false">aicr:article:2026-12-10-ai-connector-revocation</guid>
+      <description>A disconnect button, an OAuth grant and a scheduled job can each tell a different story. A read-only test gives the incident desk evidence it can use.</description>
+    </item>
     <item>
       <title>Cloudflare had a good configuration file. First it had to stop the next bad one.</title>
       <link>https://alexborsody.github.io/operational-security-review/articles/2026-12-10-cloudflare-rollback/</link>
