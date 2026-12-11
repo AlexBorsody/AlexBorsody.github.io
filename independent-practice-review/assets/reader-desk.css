@@ -1,0 +1,12 @@
+.reference-strip{display:flex;flex-wrap:wrap;align-items:baseline;gap:.6rem 1.6rem;margin:2rem 0;padding:1rem 0;border-block:1px solid var(--rule);font-size:.92rem}
+.reference-strip h2,.about-page .section-label,.about-aside h2{margin:0;color:var(--accent);font:750 .76rem/1.4 system-ui,sans-serif;letter-spacing:.095em;text-transform:uppercase}
+.reference-strip a,.about-page a{color:var(--accent);text-underline-offset:.18em}
+.about-page{margin-block:clamp(2rem,5vw,4.5rem)}
+.about-page h1{max-width:17ch;margin:.35rem 0 .75rem;font:500 clamp(2.5rem,6vw,4.8rem)/1.03 Georgia,serif;letter-spacing:-.05em}
+.about-page .intro{max-width:55ch;margin:0;font:1.28rem/1.5 Georgia,serif}
+.about-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(14rem,1fr);gap:clamp(2rem,7vw,6rem);margin-top:2.3rem}
+.about-copy>section,.about-aside{border-top:2px solid var(--ink);padding-top:1rem}
+.about-copy>section+section{margin-top:2rem}.about-copy h2{font:500 1.8rem/1.15 Georgia,serif;margin:0 0 .7rem}
+.about-copy p{margin:.65rem 0;max-width:63ch}.about-copy figure{float:left;width:min(36%,13.5rem);background:none;padding:0;margin:0 1.3rem .5rem 0}.about-copy section::after{content:"";display:block;clear:both}
+.about-copy figcaption{margin-top:.35rem;font:400 .78rem/1.4 system-ui,sans-serif}.about-aside dt{margin-top:1rem}.about-aside dd{margin:.25rem 0 1rem;font-size:.96rem}.about-aside dl{margin-top:0}
+@media(max-width:640px){.about-grid{grid-template-columns:1fr}.reference-strip{display:grid;gap:.5rem}.about-copy figure{width:39%}}
